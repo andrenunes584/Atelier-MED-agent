@@ -65,3 +65,12 @@ Qual será a data da minha visita ao setor de Psiquiatria intervencionista?
 
 
 A LGPD (Lei Geral de Proteção de Dados — Lei nº 13.709/2018) classifica informações de saúde como dados pessoais sensíveis, exigindo regras rígidas de segurança, transparência e finalidade para clínicas, hospitais, laboratórios, planos de saúde e serviços públicos.(Fonte OAB DF)
+
+## Próximos passos (Roadmap)
+
+Evolução planejada em Python + Gemini para transformar o prompt em um agente real no WhatsApp:
+
+- [ ] **Fase 1:** Agente rodando no terminal (`google-genai` + `prompt.txt` + `.env`) para validar tom, limite de 5 linhas e travas de LGPD.
+- [ ] **Fase 2:** Busca nos materiais de apoio (RAG) com leitura de PDFs citando arquivo e número da página.
+- [ ] **Fase 3:** Memória por aluno para lembrar informações da conversa (como a turma).
+- [ ] **Fase 4:** Conexão com a WhatsApp Cloud API usando FastAPI.
